@@ -15,7 +15,7 @@ written instead of days later in production.
 | **Trigger** (`on:`) | The event that starts the workflow. | push to `main`, pull request, manual button |
 | **Job** | A group of steps that runs on one fresh virtual machine (a **runner**). Jobs run in parallel unless linked with `needs`. | `lint`, `test` |
 | **Step** | One command (`run:`) or one reusable **action** (`uses:`). Steps in a job run in order and share files. | `pip install`, `pytest` |
-| **Action** | A reusable step someone published, e.g. `actions/checkout@v4`. | checkout, setup-python, upload-artifact |
+| **Action** | A reusable step someone published, e.g. `actions/checkout@v7`. | checkout, setup-python, upload-artifact |
 | **Runner** | The machine that runs a job. `ubuntu-latest` is a free GitHub-hosted Linux VM, wiped after every job. | `ubuntu-latest` |
 
 ## 3. Walking through `ci.yml`

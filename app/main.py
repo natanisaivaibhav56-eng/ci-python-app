@@ -1,4 +1,5 @@
 """A tiny Flask API used to practice CI."""
+
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
